@@ -1,0 +1,80 @@
+##############################################################################
+# 低资源语言检索增强推理系统 · 命令行演示（离线缓存复现模式）
+# E5/DeepSeek 输出为真实调用缓存；检索、校准与路径搜索实时计算
+##############################################################################
+==============================================================================
+问题 001 | According to the passage, which of the following is the most probable way to save money on business or first class airfare?
+孟加拉语原题: অনুচ্ছেদ অনুসারে, এর মধ্যে থেকে কোনটি ব্যবসায়িক বা প্রথম শ্রেণির বিমান ভাড়া থেকে টাকা বাঁচানোর সবথেক
+  A. Expensing it through your company
+  B. Booking first class instead of business
+  C. Booking a non-direct first class flight
+  D. Finding a discount
+检索与证据路径搜索（A*）
+  种子数=6 | 扩展节点=20 | 路径=First and business class flights
+  Top1 [24.0315] First and business class flights
+      The obvious way of flying in first or business class is to fork out a thick wad of money for the privilege (or, better yet, get your company to do it 
+  Top2 [12.7110] Aggregators
+      Nowadays air travel is only rarely booked directly through the airline without first searching and comparing prices. Sometimes the same flight can hav
+  Top3 [12.2041] Budget travel
+      If you want to see the world on the cheap, for necessity, lifestyle or challenge, there are some ways to do that. Basically, they fall into two catego
+生成与事实一致性门控（DeepSeek 真实调用；同模型端到端重跑）
+  B0=C B1=A B2(旧E5)=A B2new(FS-Cal+A*)=A B3-Full=A | 一致性标记=SUPPORTED
+  B3-S 决策: ANSWER → A. Expensing it through your company
+  （评测信息）标准答案=A；证据路径Top-3命中=True
+==============================================================================
+问题 009 | Which type of visa might require someone to provide proof of sufficient monetary support?
+孟加拉语原题: এর মধ্যে কোন ধরনের ভিসার জন্য কাউকে যথেষ্ট আর্থিক সহায়তার প্রমাণ দিতে হতে পারে?
+  A. Business visa
+  B. Tourist visa
+  C. Temporary visa
+  D. Student visa
+检索与证据路径搜索（A*）
+  种子数=7 | 扩展节点=20 | 路径=Studying abroad
+  Top1 [15.9325] Studying abroad
+      While you may not need a visa for short visits to certain countries as a tourist or for business, going there as an international student generally re
+  Top2 [13.1548] Visa
+      Registration is an additional requirement for the visa process. In some countries, you must register your presence and address where you are staying w
+  Top3 [13.0106] Budget travel
+      If you want to see the world on the cheap, for necessity, lifestyle or challenge, there are some ways to do that. Basically, they fall into two catego
+生成与事实一致性门控（DeepSeek 真实调用；同模型端到端重跑）
+  B0=D B1=D B2(旧E5)=B B2new(FS-Cal+A*)=D B3-Full=D | 一致性标记=SUPPORTED
+  B3-S 决策: ANSWER → D. Student visa
+  （评测信息）标准答案=D；证据路径Top-3命中=True
+==============================================================================
+问题 009 | Which type of visa might require someone to provide proof of sufficient monetary support?
+孟加拉语原题: এর মধ্যে কোন ধরনের ভিসার জন্য কাউকে যথেষ্ট আর্থিক সহায়তার প্রমাণ দিতে হতে পারে?
+  A. Business visa
+  B. Tourist visa
+  C. Temporary visa
+  D. Student visa
+检索与证据路径搜索（MCTS）
+  种子数=7 | 扩展节点=31 | 路径=Budget travel → Travel insurance → Visa → Studying abroad
+  Top1 [15.9325] Studying abroad
+      While you may not need a visa for short visits to certain countries as a tourist or for business, going there as an international student generally re
+  Top2 [13.1548] Visa
+      Registration is an additional requirement for the visa process. In some countries, you must register your presence and address where you are staying w
+  Top3 [13.0106] Budget travel
+      If you want to see the world on the cheap, for necessity, lifestyle or challenge, there are some ways to do that. Basically, they fall into two catego
+生成与事实一致性门控（DeepSeek 真实调用；同模型端到端重跑）
+  B0=D B1=D B2(旧E5)=B B2new(FS-Cal+A*)=D B3-Full=D | 一致性标记=SUPPORTED
+  B3-S 决策: ANSWER → D. Student visa
+  （评测信息）标准答案=D；证据路径Top-3命中=True
+==============================================================================
+问题 007 | Based on the passage, what is not be criticized by conservatives?
+孟加拉语原题: অনুচ্ছেদের ভিত্তিতে, কোন বিষয়টি নিয়ে রক্ষণশীল ব্যক্তিরাও কোনো সমালোচনা করেন না?
+  A. Relief spending
+  B. The lack of reconstruction effort
+  C. Who’s being awarded reconstruction contracts
+  D. Reconstruction spending
+检索与证据路径搜索（A*）
+  种子数=8 | 扩展节点=20 | 路径=DeLay declares %27victory%27 in war on U.S. budget fat
+  Top1 [12.7681] DeLay declares %27victory%27 in war on U.S. budget fat
+      "The debate was sparked by controversy over spending on relief and reconstruction in the wake Hurricane Katrina; which some fiscal conservatives have 
+  Top2 [10.2933] UK threat level reduced to %27severe%27
+      "She said, ""There is no intelligence to suggest that an attack is expected imminently. However, the reduction of the threat level to severe does not 
+  Top3 [9.8960] Iraq Study Group Report: Iraq could be on a slide towards chaos
+      The Iraq Study Group presented its report at 12.00 GMT today. It warns No one can guarantee that any course of action in Iraq at this point will stop 
+生成与事实一致性门控（DeepSeek 真实调用；同模型端到端重跑）
+  B0=D B1=B B2(旧E5)=D B2new(FS-Cal+A*)=B B3-Full=C | 一致性标记=UNSUPPORTED
+  B3-S 决策: ABSTAIN
+  （评测信息）标准答案=C；证据路径Top-3命中=True

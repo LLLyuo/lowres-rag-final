@@ -1,0 +1,2531 @@
+[
+  {
+    "name": "B0_LLM_only",
+    "accuracy": 0.55,
+    "hallucination_rate": 0.45,
+    "items": [
+      {
+        "id": "https://en.wikivoyage.org/wiki/First_and_business_class_flights#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Languages/Hindi#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/General_Biology/Genetics/DNA,_The_Genetic_Material#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/High_School_Biology/Nature_of_Science#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Hurricane_Fred_churns_the_Atlantic#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Hebrews#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/DeLay_declares_%27victory%27_in_war_on_U.S._budget_fat#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Festivals_of_Kerala#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Studying_abroad#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/2010_FIBA_World_Championship_starts#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/American_Revolution/Ticonderoga_and_Bunker_Hill#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Typhoon_prompts_massive_evacuations_in_China#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Bali_climate_change_conference_begins#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Women%E2%80%99s_boxing_to_be_included_in_the_2012_Olympics_for_the_first_time#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Botanical_tourism_in_Singapore#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/8.0_magnitude_earthquake_occurs_near_Tonga#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Food_and_drink#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Car_crashes_into_house_in_Suffolk,_UK,_seriously_injuring_man#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Michael_Schumacher_calls_off_Formula_1_comeback_due_to_injury#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Cholera_outbreak_hits_Angola#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Paris#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/FBI_recruits_for_%22War_on_Porn%22#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Animal_Behavior/Biological_Rhythms#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Japanese_tourist_travels_through_37_countries_on_just_$2#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Evolutionary_Perspective_on_Social_Cognitions#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/History_of_Technology/Cultural_Determinism#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Romans#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Crossing_guard_killed_by_truck_in_Glasgow,_Scotland#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Russian_military_cargo_jet_crash_kills_eleven_in_Siberia#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Scientists_report_two_life-saving_treatments_for_Ebola#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Effect_of_sanctions_%27like_war%27_says_Iran%27s_Ahmadinejad#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Introduction_to_Sociology/Society#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Remnants_of_Hurricane_Felicia_affect_Hawaii#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Grand_Canyon#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Solar_System/Jupiter/Io#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:World_Heritage_Sites/Pyramids_of_Giza#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Stay_safe#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Hong_Kong#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/California_lawmaker_denies_affairs_after_sexual_discussion_becomes_public#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Gas_explosion_reported_in_Hammersmith,_London#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/New_Australian_Prime_Minister_signs_Kyoto#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Fossilized_remains_of_small_dinosaur_rediscovered_in_Canada#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Anne_Frank_tree_saved_from_being_chopped_down#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Taiwanese_consumer_laptop_market_faces_change_following_ASUStek_winning_sustainability_award#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Music_festival_circuit#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Argentina%27s_first_lady_launches_presidential_bid#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:The_Elements/Hydrogen#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Warfare#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Two-day_bird_flu_conference_draws_$1.9_billion_in_pledges#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Nationalised_bank_Northern_Rock_sold_to_Virgin_Money#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Montevideo#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/U.S._President_arrives_in_Singapore#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Peak_Oil:_High_Tide_for_an_Oil_Addicted_World/Personal_Action#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/First_Aid/Primary_Assessment_%26_Basic_Life_Support#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Researchers_report_rapid_formation_of_new_bird_species_in_Gal%C3%A1pagos_islands#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Introduction_to_Paleoanthropology/Bones#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/A_5.6_Richter_quake_hits_Western_Montana#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Transport/History#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Italy_arrests_reputed_Mafia_boss_Lo_Piccolo#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Sealing_ships_trapped_in_ice_off_coast_of_Newfoundland#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Kings_and_Queens_of_England/The_Anglo-Saxons#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Tennis:_Andy_Murray_wins_Montreal_Masters_2009#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Aerosmith_sued_over_late_cancellation_of_gig_in_Maui,_Hawaii#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Visa#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Egyptians#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Asia/Taiwan#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Talk#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Biology/Origin_of_Life#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Huge_Gay_Pride_parade_held_in_Brazil#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Spam_mailer_gets_9_year_jail_sentence#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/EBay_to_acquire_Skype#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Businessman_and_founder_of_The_Weather_Channel_Frank_Batten_dies_at_82#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Building_collapses_in_Mecca_at_eve_of_Hajj_pillgrimage#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/South_Asian_cuisine#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Cinque_Terre#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/UK_threat_level_reduced_to_%27severe%27#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Basics#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Animal_Behavior/Army_Ants_-_Social_Hierarchy,_Life_Cycles,_and_Migration#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/National_Hockey_League_news:_March_22,_2008#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Investigation_of_Deutsche_Bank_headquarters_spills_into_second_day#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Ice_Skates#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Greeks#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Wikimedia_Foundation_addresses_controversial_content_conflict#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Brazilian_footballer_Gabriel_Jesus_signs_contract_extension_with_Manchester_City#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Sam_Simon,_%27The_Simpsons%27_co-creator,_dies_aged_59#2",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Communication_Theory/Uses_and_Gratifications#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Roman_Culture/Medicine#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Travel_photography/Film#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Teen_post_officer_hides_400_New_Year_cards_in_Japanese_snow#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Distributed_computing_to_get_%22interstellar_project%22#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Izmir#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Norse#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/24_people_rescued_from_roller_coaster_at_California%27s_Great_America_theme_park#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Vancouver#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Tourist_plane_crash_in_Papua_New_Guinea_leaves_thirteen_dead#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Haitian_cholera_victims_threaten_United_Nations_with_lawsuit#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Meteorites_in_Morocco_found_to_be_from_Mars#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Japanese_Olympic_judoka_Hitoshi_Saito_dies_aged_54#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Amsterdam/Canal_District#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/The_Organ_Systems/nervous#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      }
+    ]
+  },
+  {
+    "name": "B1_Mono_RAG_BM25",
+    "accuracy": 0.76,
+    "hallucination_rate": 0.28,
+    "items": [
+      {
+        "id": "https://en.wikivoyage.org/wiki/First_and_business_class_flights#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Languages/Hindi#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/General_Biology/Genetics/DNA,_The_Genetic_Material#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/High_School_Biology/Nature_of_Science#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Hurricane_Fred_churns_the_Atlantic#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Hebrews#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/DeLay_declares_%27victory%27_in_war_on_U.S._budget_fat#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Festivals_of_Kerala#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Studying_abroad#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/2010_FIBA_World_Championship_starts#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/American_Revolution/Ticonderoga_and_Bunker_Hill#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Typhoon_prompts_massive_evacuations_in_China#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Bali_climate_change_conference_begins#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Women%E2%80%99s_boxing_to_be_included_in_the_2012_Olympics_for_the_first_time#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Botanical_tourism_in_Singapore#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/8.0_magnitude_earthquake_occurs_near_Tonga#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Food_and_drink#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Car_crashes_into_house_in_Suffolk,_UK,_seriously_injuring_man#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Michael_Schumacher_calls_off_Formula_1_comeback_due_to_injury#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Cholera_outbreak_hits_Angola#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Paris#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/FBI_recruits_for_%22War_on_Porn%22#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Animal_Behavior/Biological_Rhythms#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Japanese_tourist_travels_through_37_countries_on_just_$2#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Evolutionary_Perspective_on_Social_Cognitions#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/History_of_Technology/Cultural_Determinism#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Romans#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Crossing_guard_killed_by_truck_in_Glasgow,_Scotland#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Russian_military_cargo_jet_crash_kills_eleven_in_Siberia#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Scientists_report_two_life-saving_treatments_for_Ebola#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Effect_of_sanctions_%27like_war%27_says_Iran%27s_Ahmadinejad#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Introduction_to_Sociology/Society#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Remnants_of_Hurricane_Felicia_affect_Hawaii#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Grand_Canyon#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Solar_System/Jupiter/Io#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:World_Heritage_Sites/Pyramids_of_Giza#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Stay_safe#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Hong_Kong#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/California_lawmaker_denies_affairs_after_sexual_discussion_becomes_public#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Gas_explosion_reported_in_Hammersmith,_London#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/New_Australian_Prime_Minister_signs_Kyoto#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Fossilized_remains_of_small_dinosaur_rediscovered_in_Canada#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Anne_Frank_tree_saved_from_being_chopped_down#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Taiwanese_consumer_laptop_market_faces_change_following_ASUStek_winning_sustainability_award#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Music_festival_circuit#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Argentina%27s_first_lady_launches_presidential_bid#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:The_Elements/Hydrogen#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Warfare#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Two-day_bird_flu_conference_draws_$1.9_billion_in_pledges#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Nationalised_bank_Northern_Rock_sold_to_Virgin_Money#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Montevideo#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/U.S._President_arrives_in_Singapore#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Peak_Oil:_High_Tide_for_an_Oil_Addicted_World/Personal_Action#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/First_Aid/Primary_Assessment_%26_Basic_Life_Support#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Researchers_report_rapid_formation_of_new_bird_species_in_Gal%C3%A1pagos_islands#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Introduction_to_Paleoanthropology/Bones#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/A_5.6_Richter_quake_hits_Western_Montana#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Transport/History#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Italy_arrests_reputed_Mafia_boss_Lo_Piccolo#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Sealing_ships_trapped_in_ice_off_coast_of_Newfoundland#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Kings_and_Queens_of_England/The_Anglo-Saxons#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Tennis:_Andy_Murray_wins_Montreal_Masters_2009#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Aerosmith_sued_over_late_cancellation_of_gig_in_Maui,_Hawaii#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Visa#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Egyptians#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Asia/Taiwan#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Talk#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Biology/Origin_of_Life#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Huge_Gay_Pride_parade_held_in_Brazil#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Spam_mailer_gets_9_year_jail_sentence#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/EBay_to_acquire_Skype#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Businessman_and_founder_of_The_Weather_Channel_Frank_Batten_dies_at_82#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Building_collapses_in_Mecca_at_eve_of_Hajj_pillgrimage#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/South_Asian_cuisine#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Cinque_Terre#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/UK_threat_level_reduced_to_%27severe%27#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Basics#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Animal_Behavior/Army_Ants_-_Social_Hierarchy,_Life_Cycles,_and_Migration#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/National_Hockey_League_news:_March_22,_2008#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Investigation_of_Deutsche_Bank_headquarters_spills_into_second_day#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Ice_Skates#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Greeks#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Wikimedia_Foundation_addresses_controversial_content_conflict#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Brazilian_footballer_Gabriel_Jesus_signs_contract_extension_with_Manchester_City#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Sam_Simon,_%27The_Simpsons%27_co-creator,_dies_aged_59#2",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Communication_Theory/Uses_and_Gratifications#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Roman_Culture/Medicine#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Travel_photography/Film#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Teen_post_officer_hides_400_New_Year_cards_in_Japanese_snow#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Distributed_computing_to_get_%22interstellar_project%22#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Izmir#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Norse#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/24_people_rescued_from_roller_coaster_at_California%27s_Great_America_theme_park#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Vancouver#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Tourist_plane_crash_in_Papua_New_Guinea_leaves_thirteen_dead#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Haitian_cholera_victims_threaten_United_Nations_with_lawsuit#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Meteorites_in_Morocco_found_to_be_from_Mars#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Japanese_Olympic_judoka_Hitoshi_Saito_dies_aged_54#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Amsterdam/Canal_District#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/The_Organ_Systems/nervous#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      }
+    ]
+  },
+  {
+    "name": "B2_Bilingual_RAG_E5",
+    "accuracy": 0.82,
+    "hallucination_rate": 0.21,
+    "items": [
+      {
+        "id": "https://en.wikivoyage.org/wiki/First_and_business_class_flights#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Languages/Hindi#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/General_Biology/Genetics/DNA,_The_Genetic_Material#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/High_School_Biology/Nature_of_Science#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Hurricane_Fred_churns_the_Atlantic#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Hebrews#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/DeLay_declares_%27victory%27_in_war_on_U.S._budget_fat#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Festivals_of_Kerala#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Studying_abroad#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/2010_FIBA_World_Championship_starts#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/American_Revolution/Ticonderoga_and_Bunker_Hill#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Typhoon_prompts_massive_evacuations_in_China#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Bali_climate_change_conference_begins#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Women%E2%80%99s_boxing_to_be_included_in_the_2012_Olympics_for_the_first_time#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Botanical_tourism_in_Singapore#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/8.0_magnitude_earthquake_occurs_near_Tonga#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Food_and_drink#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Car_crashes_into_house_in_Suffolk,_UK,_seriously_injuring_man#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Michael_Schumacher_calls_off_Formula_1_comeback_due_to_injury#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Cholera_outbreak_hits_Angola#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Paris#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/FBI_recruits_for_%22War_on_Porn%22#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Animal_Behavior/Biological_Rhythms#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Japanese_tourist_travels_through_37_countries_on_just_$2#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Evolutionary_Perspective_on_Social_Cognitions#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/History_of_Technology/Cultural_Determinism#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Romans#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Crossing_guard_killed_by_truck_in_Glasgow,_Scotland#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Russian_military_cargo_jet_crash_kills_eleven_in_Siberia#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Scientists_report_two_life-saving_treatments_for_Ebola#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Effect_of_sanctions_%27like_war%27_says_Iran%27s_Ahmadinejad#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Introduction_to_Sociology/Society#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Remnants_of_Hurricane_Felicia_affect_Hawaii#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Grand_Canyon#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Solar_System/Jupiter/Io#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:World_Heritage_Sites/Pyramids_of_Giza#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Stay_safe#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Hong_Kong#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/California_lawmaker_denies_affairs_after_sexual_discussion_becomes_public#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Gas_explosion_reported_in_Hammersmith,_London#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/New_Australian_Prime_Minister_signs_Kyoto#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Fossilized_remains_of_small_dinosaur_rediscovered_in_Canada#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Anne_Frank_tree_saved_from_being_chopped_down#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Taiwanese_consumer_laptop_market_faces_change_following_ASUStek_winning_sustainability_award#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Music_festival_circuit#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Argentina%27s_first_lady_launches_presidential_bid#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:The_Elements/Hydrogen#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Warfare#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Two-day_bird_flu_conference_draws_$1.9_billion_in_pledges#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Nationalised_bank_Northern_Rock_sold_to_Virgin_Money#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Montevideo#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/U.S._President_arrives_in_Singapore#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Peak_Oil:_High_Tide_for_an_Oil_Addicted_World/Personal_Action#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/First_Aid/Primary_Assessment_%26_Basic_Life_Support#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Researchers_report_rapid_formation_of_new_bird_species_in_Gal%C3%A1pagos_islands#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Introduction_to_Paleoanthropology/Bones#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/A_5.6_Richter_quake_hits_Western_Montana#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Transport/History#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Italy_arrests_reputed_Mafia_boss_Lo_Piccolo#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Sealing_ships_trapped_in_ice_off_coast_of_Newfoundland#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Kings_and_Queens_of_England/The_Anglo-Saxons#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Tennis:_Andy_Murray_wins_Montreal_Masters_2009#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Aerosmith_sued_over_late_cancellation_of_gig_in_Maui,_Hawaii#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Visa#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Egyptians#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Asia/Taiwan#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Talk#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Biology/Origin_of_Life#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Huge_Gay_Pride_parade_held_in_Brazil#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Spam_mailer_gets_9_year_jail_sentence#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/EBay_to_acquire_Skype#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Businessman_and_founder_of_The_Weather_Channel_Frank_Batten_dies_at_82#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Building_collapses_in_Mecca_at_eve_of_Hajj_pillgrimage#1",
+        "pred": "A",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/South_Asian_cuisine#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Cinque_Terre#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/UK_threat_level_reduced_to_%27severe%27#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Basics#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Animal_Behavior/Army_Ants_-_Social_Hierarchy,_Life_Cycles,_and_Migration#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/National_Hockey_League_news:_March_22,_2008#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Investigation_of_Deutsche_Bank_headquarters_spills_into_second_day#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Ice_Skates#1",
+        "pred": "B",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Greeks#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Wikimedia_Foundation_addresses_controversial_content_conflict#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Brazilian_footballer_Gabriel_Jesus_signs_contract_extension_with_Manchester_City#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Sam_Simon,_%27The_Simpsons%27_co-creator,_dies_aged_59#2",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Communication_Theory/Uses_and_Gratifications#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Roman_Culture/Medicine#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Travel_photography/Film#1",
+        "pred": "C",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Teen_post_officer_hides_400_New_Year_cards_in_Japanese_snow#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Distributed_computing_to_get_%22interstellar_project%22#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Izmir#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Norse#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/24_people_rescued_from_roller_coaster_at_California%27s_Great_America_theme_park#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Vancouver#1",
+        "pred": "D",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Tourist_plane_crash_in_Papua_New_Guinea_leaves_thirteen_dead#1",
+        "pred": "C",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Haitian_cholera_victims_threaten_United_Nations_with_lawsuit#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Meteorites_in_Morocco_found_to_be_from_Mars#1",
+        "pred": "B",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Japanese_Olympic_judoka_Hitoshi_Saito_dies_aged_54#1",
+        "pred": "D",
+        "correct": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Amsterdam/Canal_District#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/The_Organ_Systems/nervous#1",
+        "pred": "A",
+        "correct": true,
+        "gold_support": true
+      }
+    ]
+  },
+  {
+    "name": "B3_Full_Consistency",
+    "accuracy": 0.85,
+    "hallucination_rate": 0.22,
+    "flag_rate": 0.36,
+    "items": [
+      {
+        "id": "https://en.wikivoyage.org/wiki/First_and_business_class_flights#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Languages/Hindi#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/General_Biology/Genetics/DNA,_The_Genetic_Material#1",
+        "pred": "D",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/High_School_Biology/Nature_of_Science#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Hurricane_Fred_churns_the_Atlantic#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Hebrews#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/DeLay_declares_%27victory%27_in_war_on_U.S._budget_fat#1",
+        "pred": "D",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Festivals_of_Kerala#1",
+        "pred": "A",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Studying_abroad#1",
+        "pred": "B",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/2010_FIBA_World_Championship_starts#1",
+        "pred": "D",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/American_Revolution/Ticonderoga_and_Bunker_Hill#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Typhoon_prompts_massive_evacuations_in_China#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Bali_climate_change_conference_begins#1",
+        "pred": "B",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Women%E2%80%99s_boxing_to_be_included_in_the_2012_Olympics_for_the_first_time#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Botanical_tourism_in_Singapore#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/8.0_magnitude_earthquake_occurs_near_Tonga#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Food_and_drink#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Car_crashes_into_house_in_Suffolk,_UK,_seriously_injuring_man#1",
+        "pred": "C",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Michael_Schumacher_calls_off_Formula_1_comeback_due_to_injury#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Cholera_outbreak_hits_Angola#1",
+        "pred": "B",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Paris#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/FBI_recruits_for_%22War_on_Porn%22#1",
+        "pred": "C",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Animal_Behavior/Biological_Rhythms#1",
+        "pred": "C",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Japanese_tourist_travels_through_37_countries_on_just_$2#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Cognitive_Psychology_and_Cognitive_Neuroscience/Evolutionary_Perspective_on_Social_Cognitions#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/History_of_Technology/Cultural_Determinism#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Romans#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Crossing_guard_killed_by_truck_in_Glasgow,_Scotland#1",
+        "pred": "D",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Russian_military_cargo_jet_crash_kills_eleven_in_Siberia#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Scientists_report_two_life-saving_treatments_for_Ebola#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Effect_of_sanctions_%27like_war%27_says_Iran%27s_Ahmadinejad#1",
+        "pred": "D",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Introduction_to_Sociology/Society#1",
+        "pred": "B",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Remnants_of_Hurricane_Felicia_affect_Hawaii#1",
+        "pred": "D",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Grand_Canyon#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Solar_System/Jupiter/Io#1",
+        "pred": "D",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:World_Heritage_Sites/Pyramids_of_Giza#1",
+        "pred": "C",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Stay_safe#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Hong_Kong#1",
+        "pred": "C",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/California_lawmaker_denies_affairs_after_sexual_discussion_becomes_public#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Gas_explosion_reported_in_Hammersmith,_London#1",
+        "pred": "B",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/New_Australian_Prime_Minister_signs_Kyoto#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Fossilized_remains_of_small_dinosaur_rediscovered_in_Canada#1",
+        "pred": "B",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Anne_Frank_tree_saved_from_being_chopped_down#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Taiwanese_consumer_laptop_market_faces_change_following_ASUStek_winning_sustainability_award#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Music_festival_circuit#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Argentina%27s_first_lady_launches_presidential_bid#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:The_Elements/Hydrogen#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Warfare#1",
+        "pred": "B",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Two-day_bird_flu_conference_draws_$1.9_billion_in_pledges#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Nationalised_bank_Northern_Rock_sold_to_Virgin_Money#1",
+        "pred": "D",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Montevideo#1",
+        "pred": "C",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/U.S._President_arrives_in_Singapore#1",
+        "pred": "D",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Peak_Oil:_High_Tide_for_an_Oil_Addicted_World/Personal_Action#1",
+        "pred": "A",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/First_Aid/Primary_Assessment_%26_Basic_Life_Support#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Researchers_report_rapid_formation_of_new_bird_species_in_Gal%C3%A1pagos_islands#1",
+        "pred": "D",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Introduction_to_Paleoanthropology/Bones#1",
+        "pred": "D",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/A_5.6_Richter_quake_hits_Western_Montana#1",
+        "pred": "B",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Transport/History#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Italy_arrests_reputed_Mafia_boss_Lo_Piccolo#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Sealing_ships_trapped_in_ice_off_coast_of_Newfoundland#1",
+        "pred": "D",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Kings_and_Queens_of_England/The_Anglo-Saxons#1",
+        "pred": "A",
+        "correct": false,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Tennis:_Andy_Murray_wins_Montreal_Masters_2009#1",
+        "pred": "C",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Aerosmith_sued_over_late_cancellation_of_gig_in_Maui,_Hawaii#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Visa#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Egyptians#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Asia/Taiwan#1",
+        "pred": "D",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Talk#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Biology/Origin_of_Life#1",
+        "pred": "A",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Huge_Gay_Pride_parade_held_in_Brazil#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Spam_mailer_gets_9_year_jail_sentence#1",
+        "pred": "B",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/EBay_to_acquire_Skype#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Businessman_and_founder_of_The_Weather_Channel_Frank_Batten_dies_at_82#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Building_collapses_in_Mecca_at_eve_of_Hajj_pillgrimage#1",
+        "pred": "D",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/South_Asian_cuisine#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Cinque_Terre#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/UK_threat_level_reduced_to_%27severe%27#1",
+        "pred": "D",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Basic_Physics_of_Digital_Radiography/The_Basics#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Animal_Behavior/Army_Ants_-_Social_Hierarchy,_Life_Cycles,_and_Migration#1",
+        "pred": "C",
+        "correct": false,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/National_Hockey_League_news:_March_22,_2008#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Investigation_of_Deutsche_Bank_headquarters_spills_into_second_day#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:How_Things_Work/Ice_Skates#1",
+        "pred": "B",
+        "correct": false,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Greeks#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Wikimedia_Foundation_addresses_controversial_content_conflict#1",
+        "pred": "A",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Brazilian_footballer_Gabriel_Jesus_signs_contract_extension_with_Manchester_City#1",
+        "pred": "D",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Sam_Simon,_%27The_Simpsons%27_co-creator,_dies_aged_59#2",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Communication_Theory/Uses_and_Gratifications#1",
+        "pred": "C",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Roman_Culture/Medicine#1",
+        "pred": "A",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Travel_photography/Film#1",
+        "pred": "C",
+        "correct": false,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Teen_post_officer_hides_400_New_Year_cards_in_Japanese_snow#1",
+        "pred": "C",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Distributed_computing_to_get_%22interstellar_project%22#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Izmir#1",
+        "pred": "D",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/Wikijunior:Ancient_Civilizations/Norse#1",
+        "pred": "B",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/24_people_rescued_from_roller_coaster_at_California%27s_Great_America_theme_park#1",
+        "pred": "A",
+        "correct": true,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Vancouver#1",
+        "pred": "D",
+        "correct": true,
+        "flag": true,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Tourist_plane_crash_in_Papua_New_Guinea_leaves_thirteen_dead#1",
+        "pred": "C",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Haitian_cholera_victims_threaten_United_Nations_with_lawsuit#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Meteorites_in_Morocco_found_to_be_from_Mars#1",
+        "pred": "B",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikinews.org/wiki/Japanese_Olympic_judoka_Hitoshi_Saito_dies_aged_54#1",
+        "pred": "D",
+        "correct": false,
+        "flag": true,
+        "gold_support": false
+      },
+      {
+        "id": "https://en.wikivoyage.org/wiki/Amsterdam/Canal_District#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      },
+      {
+        "id": "https://en.wikibooks.org/wiki/The_Organ_Systems/nervous#1",
+        "pred": "A",
+        "correct": true,
+        "flag": false,
+        "gold_support": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+﻿题号,标准答案,标准答案文本,B0,B1,B2(旧E5),B2new(FS-Cal+A*),B3-Full预测,一致性标记,自动核验gold_support,自动正确性
+2,A,If dialects very similar to Hindi are being counted,A,C,A,A,A,False,True,True
+10,A,"Sezen Aksu, Alessandro Safina and Haris Alexiou",C,C,C,A,A,True,True,True
+15,C,Suffering heat exhaustion,C,C,C,C,C,False,True,True
+19,B,Following his seventh championship win,D,B,B,B,B,False,True,True
+23,C,Biological clocks,C,C,C,A,C,True,True,True
+32,B,Producing food to sell to others,B,B,B,B,B,False,True,True
+34,B,April 1st,B,B,B,B,B,True,True,True
+36,B,The use of stone,C,A,A,C,C,True,False,False
+38,A,The Northern shore,C,A,C,C,C,True,True,False
+58,A,Seven million years ago,C,A,A,A,A,False,True,True
+63,C,Concert,C,C,C,C,C,False,True,True
+71,C,Skype,C,C,C,C,C,False,True,True
+73,D,The majority of the guests were from the holy city,D,D,A,D,D,True,False,True
+75,C,By train or boat,A,A,C,A,A,True,False,False
+81,A,The slight curve on the bottom of the skate’s blade,A,A,B,B,B,False,True,False
+83,A,The site’s new policy regarding sexual content,C,A,A,A,A,True,True,True
+90,B,Northern California,B,B,B,B,B,False,True,True
+91,D,Red-tiled roofs,D,D,D,D,D,True,True,True
+94,D,Whistler,C,C,D,D,D,False,True,True
+98,A,Two time World Champion,B,D,D,D,D,True,False,False

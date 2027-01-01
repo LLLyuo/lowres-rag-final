@@ -1,0 +1,43 @@
+{
+  "retrieval": {
+    "BM25_Bengali": {
+      "R@1": 0.56,
+      "R@3": 0.66
+    },
+    "E5_English": {
+      "R@1": 0.63,
+      "R@3": 0.8
+    }
+  },
+  "answer": [
+    {
+      "name": "B0_LLM_only",
+      "accuracy": 0.55,
+      "unsupported": 0.45,
+      "flag_rate": 0.0
+    },
+    {
+      "name": "B1_Mono_RAG_BM25",
+      "accuracy": 0.76,
+      "unsupported": 0.28,
+      "flag_rate": 0.0
+    },
+    {
+      "name": "B2_Bilingual_RAG_E5",
+      "accuracy": 0.82,
+      "unsupported": 0.21,
+      "flag_rate": 0.0
+    },
+    {
+      "name": "B3_Full_Consistency",
+      "accuracy": 0.85,
+      "unsupported": 0.22,
+      "flag_rate": 0.36
+    }
+  ],
+  "B3_selective": {
+    "coverage": 0.64,
+    "answered_accuracy": 0.953125,
+    "answered_unsupported": 0.015625
+  }
+}

@@ -1,0 +1,21 @@
+﻿题号,问题(官方英文),系统决策(B3-S),系统答案,证据路径Top1,预填:证据是否支持答案(1/0/N/A),预填:答案是否正确(1/0/N/A),预填:拒答是否合理(1/0/N/A),预填依据/备注,复核人签字/日期
+2,"According to the passage, the number of native Hindi speakers fluctuates based on which factor?",ANSWER,A. If dialects very similar to Hindi are being counted,Hindi,1,1,N/A,B2new=A(对)，B3-Full=A(对)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+10,What was the second-last performance of the evening?,ABSTAIN,,2010 FIBA World Championship starts,N/A,N/A,0,B2new=A与金标一致且标准证据支持，却被标记并拒答，属误拒；B3-Full=A(对),罗杨 2027-01-01
+15,Which of the following is issues is mostly likely to arise while staying in the high tropics area of Singapore?,ANSWER,C. Suffering heat exhaustion,Botanical tourism in Singapore,1,1,N/A,B2new=C(对)，B3-Full=C(对)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+19,When did Schumacher retire?,ANSWER,B. Following his seventh championship win,Michael Schumacher calls off Formula 1 comeback due to injury,1,1,N/A,B2new=B(对)，B3-Full=B(对)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+23,Which of the following will continue despite the presence of external cues?,ABSTAIN,,UK threat level reduced to %27severe%27,N/A,N/A,1,B2new=A(错)，B3-S拒答避免了错误候选；B3-Full=C(对),罗杨 2027-01-01
+32,"Based on the passage, which of the following practices is not consistent with subsistence-oriented agriculture?",ANSWER,B. Producing food to sell to others,Society,1,1,N/A,B2new=B(对)，B3-Full=B(对)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+34,When would a backcountry permit for a start day in August become available?,ABSTAIN,,Grand Canyon,N/A,N/A,0,B2new=B与金标一致且标准证据支持，却被标记并拒答，属误拒；B3-Full=B(对),罗杨 2027-01-01
+36,"According to the passage, what quality of the Giza pyramids wasn’t likely to be marveled at by the New Kingdom Egyptians?",ABSTAIN,,Pyramids of Giza,N/A,N/A,1,B2new=C(错)，B3-S拒答避免了错误候选；B3-Full=C(错),罗杨 2027-01-01
+38,Which location would appeal to a tourist interested in the island’s colonial history?,ABSTAIN,,Hong Kong,N/A,N/A,1,B2new=C(错)，B3-S拒答避免了错误候选；B3-Full=C(错),罗杨 2027-01-01
+58,"According to the passage, when was the earliest that a species may have walked on two legs?",ANSWER,A. Seven million years ago,History,1,1,N/A,B2new=A(对)，B3-Full=A(对)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+63,What type of event was to be held at Maui's War Memorial Stadium?,ANSWER,C. Concert,"Aerosmith sued over late cancellation of gig in Maui, Hawaii",1,1,N/A,B2new=C(对)，B3-Full=C(对)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+71,What was acquired by eBay?,ANSWER,C. Skype,EBay to acquire Skype,1,1,N/A,B2new=C(对)，B3-Full=C(对)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+73,Which statement about the hostel guests is not true?,ABSTAIN,,Hostels,N/A,N/A,1,B2new=D与金标一致，但标准证据核验判为不支持；按证据口径可接受拒答（保守）,罗杨 2027-01-01
+75,How can people reach the remote villages in the region of Liguria?,ABSTAIN,,Southern Africa,N/A,N/A,1,B2new=A(错)，B3-S拒答避免了错误候选；B3-Full=A(错),罗杨 2027-01-01
+81,Which of the following causes a skater to turn?,ANSWER,B. The dual edges along the skate’s blade,Ice Skates,1,0,N/A,B2new=B(错)，B3-Full=B(错)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+83,Which of the following is not a cause of Adam Cuerden’s frustration?,ABSTAIN,,Wikimedia Foundation addresses controversial content conflict,N/A,N/A,0,B2new=A与金标一致且标准证据支持，却被标记并拒答，属误拒；B3-Full=A(对),罗杨 2027-01-01
+90,"According to the passage, where will the lights from the Stardust spacecraft be visible first?",ANSWER,B. Northern California,Distributed computing to get %22interstellar project%22,1,1,N/A,B2new=B(对)，B3-Full=B(对)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+91,Which of the following characteristics of Izmir originated prior to the modern day?,ABSTAIN,,Izmir,N/A,N/A,0,B2new=D与金标一致且标准证据支持，却被标记并拒答，属误拒；B3-Full=D(对),罗杨 2027-01-01
+94,"According to the passage, which Vancouver destination would be the least appealing to price-conscious travelers? ",ANSWER,D. Whistler,Vancouver,1,1,N/A,B2new=D(对)，B3-Full=D(对)，一致性=SUPPORTED；证据Top1命中金标,罗杨 2027-01-01
+98,Which of the following is not one of Hitoshi Saito’s accolades?,ABSTAIN,,Japanese Olympic judoka Hitoshi Saito dies aged 54,N/A,N/A,1,B2new=D(错)，B3-S拒答避免了错误候选；B3-Full=D(错),罗杨 2027-01-01

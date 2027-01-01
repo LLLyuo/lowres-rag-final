@@ -1,0 +1,28 @@
+{
+  "reviewer": "罗杨",
+  "review_date": "2027-01-01",
+  "n_total": 20,
+  "sampling": "按 B3-S 决策分层随机抽样：10 个 ANSWER + 10 个 ABSTAIN",
+  "protocol": "AI 辅助预填（依据官方英文题面、证据路径与答案键），作者逐题复核确认；单标注者，非多人独立双盲",
+  "answered_n": 10,
+  "answered_evidence_supported": 10,
+  "answered_correct": 10,
+  "abstained_n": 10,
+  "abstain_reasonable_n": 6,
+  "abstain_false_reject_n": 4,
+  "false_reject_ids": [
+    23,
+    28,
+    33,
+    62
+  ],
+  "reasonable_ids": [
+    9,
+    56,
+    66,
+    73,
+    93,
+    98
+  ],
+  "confirmed_by_author": true
+}

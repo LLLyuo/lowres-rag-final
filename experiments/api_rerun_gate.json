@@ -1,0 +1,105 @@
+{
+  "feature_names": [
+    "flag",
+    "b3=b2new",
+    "b3=b1",
+    "b3=b0",
+    "top1",
+    "margin1-2",
+    "margin1-5",
+    "entropy",
+    "e5_top1",
+    "e5_margin",
+    "top1_stable"
+  ],
+  "gate_cv": {
+    "all": {
+      "coverage": 0.891842105263158,
+      "coverage_std": 0.024279961996351154,
+      "accuracy": 0.9229084844464103,
+      "accuracy_std": 0.00495330694600414,
+      "unsupported": 0.12250998820580863,
+      "unsupported_std": 0.012433849548059915,
+      "full_accuracy": 0.8221303258145364,
+      "full_accuracy_std": 0.021427375422807614
+    },
+    "no_flag": {
+      "coverage": 0.8729223057644111,
+      "coverage_std": 0.0240366379475026,
+      "accuracy": 0.9089338296722198,
+      "accuracy_std": 0.0040585024164503354,
+      "unsupported": 0.15092919799498744,
+      "unsupported_std": 0.005031968027060757,
+      "full_accuracy": 0.7933007518796993,
+      "full_accuracy_std": 0.021609245944839966
+    },
+    "retrieval_only": {
+      "coverage": 0.85334335839599,
+      "coverage_std": 0.022941962725169806,
+      "accuracy": 0.9346356700574967,
+      "accuracy_std": 0.008614627190025929,
+      "unsupported": 0.1313653231873046,
+      "unsupported_std": 0.009123645291589079,
+      "full_accuracy": 0.7955989974937343,
+      "full_accuracy_std": 0.01957620735222089
+    },
+    "flag_agreement": {
+      "coverage": 0.7781754385964912,
+      "coverage_std": 0.0339634486580753,
+      "accuracy": 0.9437325591505159,
+      "accuracy_std": 0.013001132251842936,
+      "unsupported": 0.06632568695494392,
+      "unsupported_std": 0.018113566699297073,
+      "full_accuracy": 0.732330827067669,
+      "full_accuracy_std": 0.02365475884271355
+    },
+    "flag_only": {
+      "coverage": 0.5842631578947369,
+      "coverage_std": 0.11542893474836415,
+      "accuracy": 0.7772508080155138,
+      "accuracy_std": 0.15173505878658275,
+      "unsupported": 0.22187308769661712,
+      "unsupported_std": 0.15132745220745097,
+      "full_accuracy": 0.5672531328320802,
+      "full_accuracy_std": 0.11267973769455635
+    }
+  },
+  "rules": {
+    "B3new-Full（全答）": {
+      "coverage": 1.0,
+      "answered_accuracy": 0.91,
+      "answered_unsupported": 0.16,
+      "full_accuracy": 0.91
+    },
+    "B3new-S（严格拒答）": {
+      "coverage": 0.73,
+      "answered_accuracy": 0.9726027397260274,
+      "answered_unsupported": 0.0273972602739726,
+      "full_accuracy": 0.71
+    },
+    "规则R1: 未标记 或 B3=B1=B2new": {
+      "coverage": 0.91,
+      "answered_accuracy": 0.9340659340659341,
+      "answered_unsupported": 0.13186813186813187,
+      "full_accuracy": 0.85
+    },
+    "规则R2: 未标记 或 B3=B1": {
+      "coverage": 0.92,
+      "answered_accuracy": 0.9347826086956522,
+      "answered_unsupported": 0.13043478260869565,
+      "full_accuracy": 0.86
+    },
+    "规则R3: 未标记 或 B3=B2new": {
+      "coverage": 0.97,
+      "answered_accuracy": 0.9175257731958762,
+      "answered_unsupported": 0.14432989690721648,
+      "full_accuracy": 0.89
+    },
+    "规则R4: 未标记 或 B3=B1=B2new=B0": {
+      "coverage": 0.86,
+      "answered_accuracy": 0.9418604651162791,
+      "answered_unsupported": 0.11627906976744186,
+      "full_accuracy": 0.81
+    }
+  }
+}

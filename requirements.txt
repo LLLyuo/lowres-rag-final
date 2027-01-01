@@ -1,0 +1,10 @@
+numpy>=1.23
+matplotlib>=3.5
+# 图形界面与录屏/截图（Tkinter 为 Python 标准库组件）
+Pillow>=9.0
+# 可选：重新编码 DEMO 视频
+# opencv-python>=4.8
+# 可选：重新计算 E5 嵌入或调用 DeepSeek API 时安装
+# torch>=2.0
+# transformers>=4.40
+# sentencepiece
